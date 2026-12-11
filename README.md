@@ -2,16 +2,14 @@
 
 **Accepted at IEEE ICCIT 2026.**
 
-Code, split file, and per-run predictions for the paper "Benchmarking Vision Transformers, CNNs, and a Lightweight Attention-Augmented Hybrid for Jute Leaf Disease Classification: An Interpretability-Focused Comparative Study".
+Code and data split for the paper "Benchmarking Vision Transformers, CNNs, and a Lightweight Attention-Augmented Hybrid for Jute Leaf Disease Classification: An Interpretability-Focused Comparative Study".
 
 ## Dataset
 Public jute leaf disease collection (Islam & Sheikh, *Data in Brief*, 2025, doi:10.1016/j.dib.2025.112334): 1,390 original images, five classes (Fresh, Dieback, Holed, Mosaic, Stem Soft Rot). The images are **not** included here; download them from the data descriptor and use the 1,390 original images, not the pre-augmented version.
 
 ## Contents
-- `<notebook>.ipynb`: full pipeline (training, evaluation, statistics, cost, ablation, Grad-CAM, localization, duplicate check). Runs end to end.
+- `lighattn-vit-5-seed-final-all.ipynb`: full pipeline (training, evaluation, statistics, cost, ablation, Grad-CAM, localization, duplicate check). Runs end to end.
 - `dataset_split.csv`: fixed stratified 70/20/10 split (973 train / 278 val / 139 test), reused by every model.
-- `predictions/`: per-run test predictions (4 models x 5 seeds).
-- `annotations/`: LabelMe rectangle boxes for the 23 annotated test images (single annotator).
 
 ## Setup
 Kaggle notebook, NVIDIA Tesla T4, PyTorch + HuggingFace Transformers, `pytorch-grad-cam`, `timm`/torchvision. Install the packages the first cell requests.
