@@ -1,6 +1,8 @@
 # Jute Leaf Disease Classification: ViT, Swin-Tiny, EfficientNetB0 and a Lightweight-Attention Hybrid
 
-Code, split file, and per-run predictions for the paper "Benchmarking Vision Transformers, CNNs, and a Lightweight Attention-Augmented Hybrid for Jute Leaf Disease Classification: An Interpretability-Focused Comparative Study" (anonymized for review).
+**Accepted at IEEE ICCIT 2026.**
+
+Code, split file, and per-run predictions for the paper "Benchmarking Vision Transformers, CNNs, and a Lightweight Attention-Augmented Hybrid for Jute Leaf Disease Classification: An Interpretability-Focused Comparative Study".
 
 ## Dataset
 Public jute leaf disease collection (Islam & Sheikh, *Data in Brief*, 2025, doi:10.1016/j.dib.2025.112334): 1,390 original images, five classes (Fresh, Dieback, Holed, Mosaic, Stem Soft Rot). The images are **not** included here; download them from the data descriptor and use the 1,390 original images, not the pre-augmented version.
@@ -28,5 +30,9 @@ Accuracy and macro-averaged precision/recall/F1 (mean +/- sample std over five s
 ## Reproducibility note
 GPU kernels are not fully deterministic: re-executing the notebook changed 2 of 20 runs by one test image each. All reported numbers come from one complete execution (about 104 minutes for the 20 main runs).
 
+## Author
+**Muhammad Tasib Ahasan**, BRAC University  
+[LinkedIn](https://www.linkedin.com/in/muhammad-tasib-ahasan-0b1b1121b) · [Kaggle](https://www.kaggle.com/muhammadtasibahasan)
+
 ## License
-Code released for review purposes. The dataset is subject to its original license.
+Code is provided for research and educational use. The dataset is subject to its original license.
